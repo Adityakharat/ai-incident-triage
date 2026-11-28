@@ -1,0 +1,74 @@
+[
+  {
+    "id": "RB-001",
+    "cause": "timestamp_truncation",
+    "title": "Timestamp exceeds target width",
+    "symptoms": "Timestamp string too long; input value truncated. Load rejected a long date time string. Length overflow in date column prevents ingestion. Datetime text exceeds varchar width. Timestamp format expansion broke the load.",
+    "diagnosis": "A source value exceeds the configured target width.",
+    "checklist": [
+      "Compare the raw timestamp format and target column definition.",
+      "Ask the data owner to approve normalization or a schema change.",
+      "Validate in staging and reconcile reprocessed records before any production rollout."
+    ]
+  },
+  {
+    "id": "RB-002",
+    "cause": "delimiter_mismatch",
+    "title": "Delimited file parsing mismatch",
+    "symptoms": "Pipe delimiter received instead of comma. CSV field count mismatch; parser expected commas. File delimiter changed and columns split incorrectly. A separator mismatch caused ingestion errors. Delimited file parsing rejects records.",
+    "diagnosis": "The observed file separator differs from the declared parser format.",
+    "checklist": [
+      "Inspect the source header and a representative row.",
+      "Confirm the supplier contract and file-format configuration.",
+      "Test the approved format and validate row and column counts before replay."
+    ]
+  },
+  {
+    "id": "RB-003",
+    "cause": "schema_drift",
+    "title": "Required columns missing",
+    "symptoms": "Required column missing from the supplier header. Schema drift removed a required source field. Header field renamed and mapping failed. Source schema lacks a required attribute. Column mapping no longer matches the incoming schema.",
+    "diagnosis": "The supplied schema omits a required field.",
+    "checklist": [
+      "Compare the incoming fields with the versioned contract.",
+      "Confirm the intended mapping with the source owner.",
+      "Test schema compatibility and downstream transformations before accepting the new feed."
+    ]
+  },
+  {
+    "id": "RB-004",
+    "cause": "job_disabled",
+    "title": "Scheduled job disabled",
+    "symptoms": "Disabled scheduler job did not run. Nightly job disabled although schedule was due. Scheduler never ran the scheduled task. Job is switched off and missed its run. A disabled scheduled process produced no execution record.",
+    "diagnosis": "A due schedule could not run because the job is disabled.",
+    "checklist": [
+      "Confirm whether disabling the job was intentional.",
+      "Check upstream readiness and obtain approval to re-enable.",
+      "Monitor the approved rerun and validate downstream outputs."
+    ]
+  },
+  {
+    "id": "RB-005",
+    "cause": "permission_denied",
+    "title": "Required permission absent",
+    "symptoms": "Access denied; service account missing grant. Permission denied when reading source table. Missing role grant prevents the data load. Authorization failure in ingestion service. The pipeline cannot access the protected object.",
+    "diagnosis": "An access-denied failure coincides with a missing required grant.",
+    "checklist": [
+      "Identify the service identity and required object-level permission.",
+      "Ask the authorised owner to review the minimum necessary grant.",
+      "Retry only after approval and confirm access in the audit trail."
+    ]
+  },
+  {
+    "id": "RB-006",
+    "cause": "downstream_delivery",
+    "title": "Generated report not delivered",
+    "symptoms": "SFTP transfer failed after report generation succeeded. Report generated but partner delivery receipt missing. Delivery failed even though SQL job succeeded. Output file exists locally but transfer task failed. SFTP delivery failed with no remote receipt.",
+    "diagnosis": "Report generation succeeded, but downstream transfer failed without a confirmed receipt.",
+    "checklist": [
+      "Inspect the transfer service, destination and delivery log.",
+      "Reconcile recipient acknowledgements before resending to avoid duplicates.",
+      "Retry the approved transfer and verify the receipt."
+    ]
+  }
+]
