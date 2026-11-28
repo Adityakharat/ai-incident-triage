@@ -1,0 +1,482 @@
+[
+  {
+    "text": "Timestamp string too long; input value truncated. Observed in overnight batch.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Timestamp string too long; input value truncated. Reported by the BI team.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Timestamp string too long; input value truncated. Detected after a vendor update.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Timestamp string too long; input value truncated. Needs investigation before the morning report.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Load rejected a long date time string. Observed in overnight batch.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Load rejected a long date time string. Reported by the BI team.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Load rejected a long date time string. Detected after a vendor update.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Load rejected a long date time string. Needs investigation before the morning report.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Length overflow in date column prevents ingestion. Observed in overnight batch.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Length overflow in date column prevents ingestion. Reported by the BI team.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Length overflow in date column prevents ingestion. Detected after a vendor update.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Length overflow in date column prevents ingestion. Needs investigation before the morning report.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Datetime text exceeds varchar width. Observed in overnight batch.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Datetime text exceeds varchar width. Reported by the BI team.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Datetime text exceeds varchar width. Detected after a vendor update.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Datetime text exceeds varchar width. Needs investigation before the morning report.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Timestamp format expansion broke the load. Observed in overnight batch.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Timestamp format expansion broke the load. Reported by the BI team.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Timestamp format expansion broke the load. Detected after a vendor update.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Timestamp format expansion broke the load. Needs investigation before the morning report.",
+    "label": "timestamp_truncation"
+  },
+  {
+    "text": "Pipe delimiter received instead of comma. Observed in overnight batch.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Pipe delimiter received instead of comma. Reported by the BI team.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Pipe delimiter received instead of comma. Detected after a vendor update.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Pipe delimiter received instead of comma. Needs investigation before the morning report.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "CSV field count mismatch; parser expected commas. Observed in overnight batch.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "CSV field count mismatch; parser expected commas. Reported by the BI team.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "CSV field count mismatch; parser expected commas. Detected after a vendor update.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "CSV field count mismatch; parser expected commas. Needs investigation before the morning report.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "File delimiter changed and columns split incorrectly. Observed in overnight batch.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "File delimiter changed and columns split incorrectly. Reported by the BI team.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "File delimiter changed and columns split incorrectly. Detected after a vendor update.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "File delimiter changed and columns split incorrectly. Needs investigation before the morning report.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "A separator mismatch caused ingestion errors. Observed in overnight batch.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "A separator mismatch caused ingestion errors. Reported by the BI team.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "A separator mismatch caused ingestion errors. Detected after a vendor update.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "A separator mismatch caused ingestion errors. Needs investigation before the morning report.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Delimited file parsing rejects records. Observed in overnight batch.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Delimited file parsing rejects records. Reported by the BI team.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Delimited file parsing rejects records. Detected after a vendor update.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Delimited file parsing rejects records. Needs investigation before the morning report.",
+    "label": "delimiter_mismatch"
+  },
+  {
+    "text": "Required column missing from the supplier header. Observed in overnight batch.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Required column missing from the supplier header. Reported by the BI team.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Required column missing from the supplier header. Detected after a vendor update.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Required column missing from the supplier header. Needs investigation before the morning report.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Schema drift removed a required source field. Observed in overnight batch.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Schema drift removed a required source field. Reported by the BI team.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Schema drift removed a required source field. Detected after a vendor update.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Schema drift removed a required source field. Needs investigation before the morning report.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Header field renamed and mapping failed. Observed in overnight batch.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Header field renamed and mapping failed. Reported by the BI team.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Header field renamed and mapping failed. Detected after a vendor update.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Header field renamed and mapping failed. Needs investigation before the morning report.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Source schema lacks a required attribute. Observed in overnight batch.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Source schema lacks a required attribute. Reported by the BI team.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Source schema lacks a required attribute. Detected after a vendor update.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Source schema lacks a required attribute. Needs investigation before the morning report.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Column mapping no longer matches the incoming schema. Observed in overnight batch.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Column mapping no longer matches the incoming schema. Reported by the BI team.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Column mapping no longer matches the incoming schema. Detected after a vendor update.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Column mapping no longer matches the incoming schema. Needs investigation before the morning report.",
+    "label": "schema_drift"
+  },
+  {
+    "text": "Disabled scheduler job did not run. Observed in overnight batch.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Disabled scheduler job did not run. Reported by the BI team.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Disabled scheduler job did not run. Detected after a vendor update.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Disabled scheduler job did not run. Needs investigation before the morning report.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Nightly job disabled although schedule was due. Observed in overnight batch.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Nightly job disabled although schedule was due. Reported by the BI team.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Nightly job disabled although schedule was due. Detected after a vendor update.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Nightly job disabled although schedule was due. Needs investigation before the morning report.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Scheduler never ran the scheduled task. Observed in overnight batch.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Scheduler never ran the scheduled task. Reported by the BI team.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Scheduler never ran the scheduled task. Detected after a vendor update.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Scheduler never ran the scheduled task. Needs investigation before the morning report.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Job is switched off and missed its run. Observed in overnight batch.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Job is switched off and missed its run. Reported by the BI team.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Job is switched off and missed its run. Detected after a vendor update.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Job is switched off and missed its run. Needs investigation before the morning report.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "A disabled scheduled process produced no execution record. Observed in overnight batch.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "A disabled scheduled process produced no execution record. Reported by the BI team.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "A disabled scheduled process produced no execution record. Detected after a vendor update.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "A disabled scheduled process produced no execution record. Needs investigation before the morning report.",
+    "label": "job_disabled"
+  },
+  {
+    "text": "Access denied; service account missing grant. Observed in overnight batch.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Access denied; service account missing grant. Reported by the BI team.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Access denied; service account missing grant. Detected after a vendor update.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Access denied; service account missing grant. Needs investigation before the morning report.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Permission denied when reading source table. Observed in overnight batch.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Permission denied when reading source table. Reported by the BI team.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Permission denied when reading source table. Detected after a vendor update.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Permission denied when reading source table. Needs investigation before the morning report.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Missing role grant prevents the data load. Observed in overnight batch.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Missing role grant prevents the data load. Reported by the BI team.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Missing role grant prevents the data load. Detected after a vendor update.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Missing role grant prevents the data load. Needs investigation before the morning report.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Authorization failure in ingestion service. Observed in overnight batch.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Authorization failure in ingestion service. Reported by the BI team.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Authorization failure in ingestion service. Detected after a vendor update.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "Authorization failure in ingestion service. Needs investigation before the morning report.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "The pipeline cannot access the protected object. Observed in overnight batch.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "The pipeline cannot access the protected object. Reported by the BI team.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "The pipeline cannot access the protected object. Detected after a vendor update.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "The pipeline cannot access the protected object. Needs investigation before the morning report.",
+    "label": "permission_denied"
+  },
+  {
+    "text": "SFTP transfer failed after report generation succeeded. Observed in overnight batch.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "SFTP transfer failed after report generation succeeded. Reported by the BI team.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "SFTP transfer failed after report generation succeeded. Detected after a vendor update.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "SFTP transfer failed after report generation succeeded. Needs investigation before the morning report.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Report generated but partner delivery receipt missing. Observed in overnight batch.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Report generated but partner delivery receipt missing. Reported by the BI team.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Report generated but partner delivery receipt missing. Detected after a vendor update.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Report generated but partner delivery receipt missing. Needs investigation before the morning report.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Delivery failed even though SQL job succeeded. Observed in overnight batch.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Delivery failed even though SQL job succeeded. Reported by the BI team.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Delivery failed even though SQL job succeeded. Detected after a vendor update.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Delivery failed even though SQL job succeeded. Needs investigation before the morning report.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Output file exists locally but transfer task failed. Observed in overnight batch.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Output file exists locally but transfer task failed. Reported by the BI team.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Output file exists locally but transfer task failed. Detected after a vendor update.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "Output file exists locally but transfer task failed. Needs investigation before the morning report.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "SFTP delivery failed with no remote receipt. Observed in overnight batch.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "SFTP delivery failed with no remote receipt. Reported by the BI team.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "SFTP delivery failed with no remote receipt. Detected after a vendor update.",
+    "label": "downstream_delivery"
+  },
+  {
+    "text": "SFTP delivery failed with no remote receipt. Needs investigation before the morning report.",
+    "label": "downstream_delivery"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "known-00-0",
+  "text": "The new datetime representation will not fit into the existing text field.",
+  "snapshot": {
+    "load": {
+      "error_code": "VALUE_TOO_LONG",
+      "observed_length": 24
+    },
+    "schema": {
+      "max_length": 20
+    }
+  }
+}
