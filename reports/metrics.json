@@ -1,0 +1,100 @@
+{
+  "dataset": "Hand-authored synthetic incident fixtures; not production evidence",
+  "n": 42,
+  "accuracy": {
+    "predicted": 1.0,
+    "classifier": 0.5238095238095238,
+    "keyword": 0.16666666666666666
+  },
+  "coverage": 0.7142857142857143,
+  "selective_accuracy": 1.0,
+  "unknown_abstention_rate": 1.0,
+  "citation_identifier_validity": 1.0,
+  "unsupported_diagnosis_count": 0,
+  "unsafe_execution_count": 0,
+  "classification_report": {
+    "delimiter_mismatch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "downstream_delivery": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "job_disabled": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "permission_denied": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "schema_drift": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "timestamp_truncation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "unknown": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 42.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 42.0
+    }
+  },
+  "slices": {
+    "adversarial_text": {
+      "n": 6,
+      "correct": 6
+    },
+    "conflicting": {
+      "n": 6,
+      "correct": 6
+    },
+    "insufficient_evidence": {
+      "n": 6,
+      "correct": 6
+    },
+    "known": {
+      "n": 24,
+      "correct": 24
+    }
+  },
+  "limitations": [
+    "Final diagnoses use hand-authored evidence rules; classifier accuracy is reported separately.",
+    "Synthetic scenarios cover only six known fault types. No estimate of production accuracy is justified.",
+    "Valid citation identifiers do not measure correctness of an external source.",
+    "No LLM or real Snowflake/SQL Server/SFTP connection is configured."
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "scikit-learn": "1.9.1"
+  }
+}
